@@ -1,0 +1,91 @@
+{
+  "origen": "72 textos sintéticos aportados; nueva ejecución, no clínica",
+  "train": 54,
+  "test": 18,
+  "resultados": {
+    "regresion_logistica": {
+      "accuracy": 0.9444444444444444,
+      "precision_macro": 0.9523809523809524,
+      "recall_macro": 0.9444444444444445,
+      "f1_macro": 0.9440559440559441,
+      "clases": [
+        "bienestar_universitario",
+        "estres_academico",
+        "situaciones_personales"
+      ],
+      "matriz": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          1,
+          5
+        ]
+      ]
+    },
+    "random_forest": {
+      "accuracy": 0.7777777777777778,
+      "precision_macro": 0.8083333333333332,
+      "recall_macro": 0.7777777777777778,
+      "f1_macro": 0.7835497835497836,
+      "clases": [
+        "bienestar_universitario",
+        "estres_academico",
+        "situaciones_personales"
+      ],
+      "matriz": [
+        [
+          5,
+          1,
+          0
+        ],
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          2,
+          4
+        ]
+      ]
+    },
+    "arbol_decision": {
+      "accuracy": 0.5,
+      "precision_macro": 0.5095238095238095,
+      "recall_macro": 0.5,
+      "f1_macro": 0.5023310023310024,
+      "clases": [
+        "bienestar_universitario",
+        "estres_academico",
+        "situaciones_personales"
+      ],
+      "matriz": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          2,
+          1,
+          3
+        ]
+      ]
+    }
+  }
+}

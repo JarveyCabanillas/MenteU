@@ -1,0 +1,29 @@
+MENTEU - GUIA RAPIDA
+1. Extrae el ZIP en una carpeta nueva.
+2. Ejecuta INICIAR.bat y abre http://127.0.0.1:8020/.
+3. Registra una cuenta de estudiante o de psicologo/a.
+4. Para probar SOS guarda un contacto de confianza desde una cuenta de estudiante.
+5. Para ofrecer citas desde una cuenta profesional, revisa la aprobacion y la agenda en el manual.
+
+El chat local funciona sin una clave externa. Configura Gemini en .env solo si deseas usarlo.
+
+Aplicaciones y utilidades necesarias
+
+1. Windows. El proyecto incluye el archivo `INICIAR.bat` para arrancar la aplicación en este sistema.
+2. Python 3.12 (recomendado). Ejecuta el servidor de MenteU. El comando `python` debe estar disponible en Windows. Si el instalador muestra la opción **Add Python to PATH**, actívala.
+3. Navegador web. Usa Microsoft Edge, Google Chrome o Mozilla Firefox para abrir la aplicación.
+4. Herramienta de descompresión. Usa una utilidad compatible con el formato del archivo recibido, ZIP o RAR, para extraer la carpeta completa del proyecto.
+5. **Conexión a internet.** Se utiliza en la primera ejecución para descargar las dependencias de Python. También es necesaria si se activa Gemini.
+
+ Pasos para iniciar la aplicación
+
+1. Extrae el archivo y abre la carpeta `MenteU_proyecto`.
+2. Haz doble clic en `INICIAR.bat` y mantén abierta la ventana del servidor.
+3. Si el navegador no se abre automáticamente, visita `http://127.0.0.1:8020/`.
+
+La versión local utiliza **SQLite**, que viene incluido con Python. La orientación funciona en modo local desde el primer arranque. Para usar **Gemini**, se requiere una clave de API configurada en el archivo `.env`.
+
+ Herramientas para editar el proyecto
+
+1. Visual Studio Code o Apache NetBeans. Usa uno de estos editores para abrir y modificar los archivos fuente.
+2. Node.js LTS con npm. Se utiliza para instalar las dependencias del frontend y recompilar la interfaz después de cambiar pantallas, botones o estilos. La interfaz ya compilada viene incluida en el paquete de entrega.

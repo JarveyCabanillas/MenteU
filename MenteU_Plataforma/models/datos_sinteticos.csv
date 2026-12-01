@@ -1,0 +1,73 @@
+﻿id_ejemplo,contexto,opcion_atencion_afin,origen
+SYN-001,Quisiera conocer las actividades de bienestar que ofrece la universidad para estudiantes.,bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-002,Busco información general sobre pausas activas y hábitos saludables durante el ciclo.,bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-003,"No tengo un problema específico, pero quiero saber qué recursos de bienestar existen.",bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-004,Me gustaría explorar talleres de autocuidado para mejorar mi rutina universitaria.,bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-005,Quiero aprender ejercicios sencillos de respiración para practicar entre clases.,bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-006,Necesito orientación sobre servicios universitarios y charlas de bienestar.,bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-007,"Busco recomendaciones generales para organizar descanso, estudio y tiempo libre.",bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-008,Quisiera acceder a una guía de bienestar con hábitos de sueño más ordenados.,bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-009,Me interesa conocer campañas universitarias de cuidado emocional y prevención.,bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-010,Quiero saber dónde encuentro materiales institucionales para fortalecer mi bienestar.,bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-011,Busco consejos de autocuidado para mantener una rutina equilibrada en el semestre.,bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-012,Me gustaría participar en talleres de habilidades socioemocionales para alumnos.,bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-013,Quiero conocer las opciones gratuitas de orientación general que ofrece el campus.,bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-014,"No necesito reservar una cita ahora, solo explorar recursos de apoyo universitario.",bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-015,Me gustaría informarme sobre actividades de relajación y pausas durante los estudios.,bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-016,Quisiera saber qué área del campus brinda información de bienestar al estudiante.,bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-017,Busco materiales para empezar una rutina de descanso y bienestar semanal.,bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-018,Necesito información sobre los canales institucionales para recibir orientación básica.,bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-019,Quiero una lista de recursos preventivos de autocuidado que pueda revisar en el celular.,bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-020,Me interesa conocer talleres del campus para desarrollar hábitos de vida saludable.,bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-021,Busco información sencilla sobre acompañamiento y bienestar para nuevos estudiantes.,bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-022,Quisiera probar ejercicios breves de atención plena como parte de mi rutina.,bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-023,Necesito conocer campañas y actividades informativas sobre cuidado emocional.,bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-024,Busco una orientación inicial sobre recursos de bienestar dentro de la universidad.,bienestar_universitario,sintetico_nuevo_no_clinico
+SYN-025,Esta semana tengo varios exámenes y trabajos pendientes y me cuesta concentrarme.,estres_academico,sintetico_nuevo_no_clinico
+SYN-026,Se me juntaron las entregas de proyectos y me preocupa no cumplir los plazos.,estres_academico,sintetico_nuevo_no_clinico
+SYN-027,Entre prácticas y evaluaciones siento mucha presión por las notas.,estres_academico,sintetico_nuevo_no_clinico
+SYN-028,Cuando se acerca un examen importante me bloqueo y no logro estudiar bien.,estres_academico,sintetico_nuevo_no_clinico
+SYN-029,Tengo tareas acumuladas y no sé cómo organizar mi horario de estudios.,estres_academico,sintetico_nuevo_no_clinico
+SYN-030,Me siento sobrecargado con cursos difíciles y presentaciones consecutivas.,estres_academico,sintetico_nuevo_no_clinico
+SYN-031,La próxima semana rindo parciales y paso el día pensando en cuánto me falta repasar.,estres_academico,sintetico_nuevo_no_clinico
+SYN-032,El plazo del trabajo grupal está cerca y me agobia que todavía no terminamos.,estres_academico,sintetico_nuevo_no_clinico
+SYN-033,Con tantas evaluaciones seguidas me resulta difícil descansar antes de clases.,estres_academico,sintetico_nuevo_no_clinico
+SYN-034,Me preocupa desaprobar un curso por la cantidad de actividades académicas.,estres_academico,sintetico_nuevo_no_clinico
+SYN-035,"Estudio y trabajo, y no consigo terminar las tareas antes de la fecha de entrega.",estres_academico,sintetico_nuevo_no_clinico
+SYN-036,La presión por mantener mi promedio me causa tensión durante las semanas de examen.,estres_academico,sintetico_nuevo_no_clinico
+SYN-037,"Tengo una exposición y dos prácticas calificadas, y siento que no alcanzo a prepararme.",estres_academico,sintetico_nuevo_no_clinico
+SYN-038,Últimamente la carga de asignaturas no me deja distribuir bien mi tiempo.,estres_academico,sintetico_nuevo_no_clinico
+SYN-039,Me pongo nervioso cada vez que anuncian evaluaciones sorpresa en clase.,estres_academico,sintetico_nuevo_no_clinico
+SYN-040,El proyecto final y los informes pendientes me están quitando horas de sueño.,estres_academico,sintetico_nuevo_no_clinico
+SYN-041,No logro avanzar mi tesis porque las entregas académicas se acumulan.,estres_academico,sintetico_nuevo_no_clinico
+SYN-042,Me siento frustrado porque estudio mucho y aun así temo mis exámenes.,estres_academico,sintetico_nuevo_no_clinico
+SYN-043,Me preocupa llegar tarde a las entregas de aula virtual de varios cursos.,estres_academico,sintetico_nuevo_no_clinico
+SYN-044,No puedo priorizar las tareas y termino estresado al estudiar a última hora.,estres_academico,sintetico_nuevo_no_clinico
+SYN-045,Los parciales coinciden con turnos de trabajo y siento presión por aprobar.,estres_academico,sintetico_nuevo_no_clinico
+SYN-046,Debo preparar laboratorios y controles de lectura al mismo tiempo esta semana.,estres_academico,sintetico_nuevo_no_clinico
+SYN-047,Me cuesta concentrarme en clase por pensar en las fechas de las evaluaciones.,estres_academico,sintetico_nuevo_no_clinico
+SYN-048,La carga del semestre se volvió intensa y necesito organizar exámenes y tareas.,estres_academico,sintetico_nuevo_no_clinico
+SYN-049,Estoy pasando por una discusión familiar y necesito conversar sobre cómo me siento.,situaciones_personales,sintetico_nuevo_no_clinico
+SYN-050,Un problema con mi pareja me tiene distraído y no sé con quién hablar.,situaciones_personales,sintetico_nuevo_no_clinico
+SYN-051,Me cuesta adaptarme después de un cambio importante en mi vida personal.,situaciones_personales,sintetico_nuevo_no_clinico
+SYN-052,Me siento solo desde que me mudé y quisiera expresar lo que estoy viviendo.,situaciones_personales,sintetico_nuevo_no_clinico
+SYN-053,He tenido conflictos con amistades y eso me está afectando durante el día.,situaciones_personales,sintetico_nuevo_no_clinico
+SYN-054,Estoy preocupado por una situación en casa y quiero recibir orientación inicial.,situaciones_personales,sintetico_nuevo_no_clinico
+SYN-055,Un desacuerdo con alguien cercano me ha dejado confundido y triste.,situaciones_personales,sintetico_nuevo_no_clinico
+SYN-056,Extraño a mi familia y quisiera encontrar una forma de hablar de ello.,situaciones_personales,sintetico_nuevo_no_clinico
+SYN-057,Una situación económica familiar me preocupa y necesito alguien que me escuche.,situaciones_personales,sintetico_nuevo_no_clinico
+SYN-058,Me resulta difícil poner límites en mis relaciones personales.,situaciones_personales,sintetico_nuevo_no_clinico
+SYN-059,Últimamente tengo problemas de convivencia en casa y me siento agotado.,situaciones_personales,sintetico_nuevo_no_clinico
+SYN-060,Quisiera hablar sobre una amistad que terminó y todavía me duele.,situaciones_personales,sintetico_nuevo_no_clinico
+SYN-061,He tenido un cambio de ciudad y me cuesta formar nuevas relaciones.,situaciones_personales,sintetico_nuevo_no_clinico
+SYN-062,Una conversación complicada con mis padres me dejó preocupado.,situaciones_personales,sintetico_nuevo_no_clinico
+SYN-063,Me cuesta manejar desacuerdos con las personas con quienes vivo.,situaciones_personales,sintetico_nuevo_no_clinico
+SYN-064,Siento tensión por responsabilidades familiares que surgieron recientemente.,situaciones_personales,sintetico_nuevo_no_clinico
+SYN-065,Un conflicto con mi grupo de amigos me tiene desanimado.,situaciones_personales,sintetico_nuevo_no_clinico
+SYN-066,Quiero orientarme respecto de un cambio en mi relación sentimental.,situaciones_personales,sintetico_nuevo_no_clinico
+SYN-067,Estoy confundido por problemas personales y me gustaría contar mi experiencia.,situaciones_personales,sintetico_nuevo_no_clinico
+SYN-068,"Me angustia una situación con un familiar, aunque mis cursos marchan normalmente.",situaciones_personales,sintetico_nuevo_no_clinico
+SYN-069,He atravesado cambios en mi entorno y extraño mi rutina anterior.,situaciones_personales,sintetico_nuevo_no_clinico
+SYN-070,Me cuesta comunicar lo que siento a una persona cercana.,situaciones_personales,sintetico_nuevo_no_clinico
+SYN-071,Tengo preocupaciones de convivencia y no sé cómo iniciar una conversación.,situaciones_personales,sintetico_nuevo_no_clinico
+SYN-072,Una dificultad personal fuera de clases me tiene pensativo últimamente.,situaciones_personales,sintetico_nuevo_no_clinico
